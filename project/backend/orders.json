@@ -1,0 +1,44 @@
+[
+  {
+    "id": "61993564-a2cd-4de2-ac03-ec38864143bd",
+    "userId": "3ac4937d-1c44-49c9-bf9b-6df9107920c8",
+    "items": [
+      {
+        "productId": "3",
+        "name": "Organic Spinach",
+        "quantity": 1,
+        "price": 0.42
+      },
+      {
+        "productId": "2",
+        "name": "Farm Fresh Eggs",
+        "quantity": 1,
+        "price": 0.84
+      },
+      {
+        "productId": "1",
+        "name": "Fresh Organic Tomatoes",
+        "quantity": 1,
+        "price": 0.06
+      }
+    ],
+    "total": 1.32,
+    "shippingInfo": {
+      "firstName": "pravin",
+      "lastName": "b",
+      "email": "pravin@gmail.com",
+      "phone": "01234567890",
+      "address": "kunnathur",
+      "city": "tirupur",
+      "state": "tamilnadu",
+      "zipCode": "641604"
+    },
+    "paymentInfo": {
+      "nameOnCard": "134567",
+      "cardNumber": "**** **** **** ****",
+      "expiryDate": "12/10",
+      "cvv": "123"
+    },
+    "timestamp": "2025-10-08T17:03:27.868Z"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "8d2d9f16-3ddc-4779-9088-abb0a0a5a25a",
+    "name": "Ganesh",
+    "email": "ganesh@gmail.com",
+    "password": "$2a$10$NB4KWaRB9ZH33M.DRs6kvOQaWDBVpTvKElJM83NmM0Z0SlJ2/vtt2",
+    "role": "customer"
+  },
+  {
+    "id": "2b9e6c26-944b-4bdc-af0a-24e4cdd5fda0",
+    "name": "Ganesh",
+    "email": "ganeshfarmer@gmail.com",
+    "password": "$2a$10$QzIoCrygkqEc9kJZg.IpjuzaT.BaKtW0MBQb.lUDxNHUCMPbOUgBe",
+    "role": "farmer"
+  },
+  {
+    "id": "3ac4937d-1c44-49c9-bf9b-6df9107920c8",
+    "name": "Pravin",
+    "email": "pravin@gmail.com",
+    "password": "$2a$10$ydl7MTo4GYOr5tbJXn2l0.ZCqDGeQrCGm60BPoUtqeVJKLMCbvdxy",
+    "role": "customer"
+  },
+  {
+    "id": "e837f898-947b-4084-83dd-2ca3000380e7",
+    "name": "Pravin",
+    "email": "pravinfarmer@gmail.com",
+    "password": "$2a$10$S/2iYKLzXtLzG.3.rB62GuZ5kD.A2OPFQyjI.RCAedfr8qpTFpp9e",
+    "role": "farmer"
+  }
+]

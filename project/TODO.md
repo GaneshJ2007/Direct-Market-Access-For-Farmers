@@ -1,0 +1,11 @@
+- [x] Modify backend/server.js to use JSON files for persistence instead of MongoDB
+  - [x] Remove mongoose connection and schemas
+  - [x] Add fs module for file operations
+  - [x] Update /register endpoint to read/write users.json
+  - [x] Update /login endpoint to read users.json
+  - [x] Update /orders endpoint to read/write orders.json
+- [ ] Test the sign-up functionality
+- [x] Add feedback form for customer login in navbar
+  - [x] Create FeedbackForm.jsx modal component with rating and comments
+  - [x] Update Navbar.jsx to include feedback button for customers and integrate modal
+  - [ ] Test the feedback form functionality
